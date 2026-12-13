@@ -6,19 +6,19 @@
       "name": "ImageAll 2",
       "summary": "녹화 한 번이면 그림 매크로 완성",
       "description": "LDPlayer · MuMu · PC 게임 창을 이미지로 자동 클릭해요. 녹화하며 평소처럼 게임하면 누른 버튼이 이미지로 찍혀 매크로가 돼요.",
-      "version": "0.3.180",
-      "notes": "업데이트한 뒤에도 바탕화면에 예전 색 아이콘이 남던 것을 고쳤어요. 켜면 저절로 바뀌어요.",
+      "version": "0.3.181",
+      "notes": "시간 칸과 숫자 칸을 다시 좌우로 끌어서 바꿀 수 있어요. 시간 칸은 앞 숫자를 잡으면 1시간씩, 뒤 숫자를 잡으면 1분씩 바뀌어요.",
       "exe": "ImageAll2.exe",
       "default_dir": "C:\\ImageAll2",
       "package": {
-        "url": "https://github.com/cnswk/imageall-download/releases/download/imageall2-0.3.180/imageall2-0.3.180.zip",
+        "url": "https://github.com/cnswk/imageall-download/releases/download/imageall2-0.3.181/imageall2-0.3.181.zip",
         "roots": [
           "ImageAll2.exe",
           "maa",
           "MaaAgentBinary"
         ],
-        "size": 59042995,
-        "sig": "d10e5f8bca653e63f01a0e52b634c852449311644ea69a2e034713f333a034c446b62580d15e77551ec9c4c474e4c082077de07d7464aa4c71c7fd5afa44bc0c"
+        "size": 59049380,
+        "sig": "e295fb91d046e15ebcd49cd1952760bf4b263416cd7d61ecf74a198f12a09992cc4985ce9cc95cecd2e27d95b42527b1637f00d4ecc5492333f07cf3c7adf101"
       },
       "links": [
         {
@@ -39,6 +39,11 @@
         "sig": "d98ca0c00d6b320600586642664281831f7aa77c23c72ad70c173ddb81d4fd1d0bc5ebc376221d736a8f77f36ad50b64a7d6e185abc954b03dbc8125e1c5a000"
       },
       "notices": [
+        {
+          "date": "2026-12-14",
+          "title": "ImageAll 2 0.3.181 시간 칸을 다시 끌어서 바꿀 수 있어요",
+          "body": "• 0.3.178부터 시간 칸과 숫자 칸을 마우스로 끌어서 바꾸는 것이 빠져 있었어요. 다시 넣었어요.\n• 시간 칸(예: 09:00)은 앞 숫자(시)를 누른 채 좌우로 끌면 1시간씩, 뒤 숫자(분)를 누른 채 끌면 1분씩 바뀌어요. 끄는 동안 잡은 숫자가 파랗게 보여요.\n• 딜레이 같은 숫자 칸도 예전처럼 끌면 바뀌어요. 오른쪽으로 끌면 늘고 왼쪽으로 끌면 줄어요.\n• 그냥 누르면 지금처럼 바로 쳐서 고칠 수 있어요. '1번 · 2번 · 직접' 같은 고르는 칸은 그대로예요.\n• 작업 파일은 그대로예요. 업데이트는 번호 창이 모두 꺼져 있을 때 돼요."
+        },
         {
           "date": "2026-12-14",
           "title": "ImageAll 2 0.3.180 바탕화면 아이콘도 새 색으로 바뀌어요(런처 0.10.21도 같이)",
