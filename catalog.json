@@ -6,19 +6,19 @@
       "name": "ImageAll 2",
       "summary": "녹화 한 번이면 그림 매크로 완성",
       "description": "LDPlayer · MuMu · PC 게임 창을 이미지로 자동 클릭해요. 녹화하며 평소처럼 게임하면 누른 버튼이 이미지로 찍혀 매크로가 돼요.",
-      "version": "0.3.178",
-      "notes": "몇 시에 '랜덤'인 이미지는 하는 시각을 미리 뽑아 남은 시간을 보여 줘요. [언제] 칸은 무엇을 골라도 줄이 안 움직이고, 숫자 · 시각 칸은 누르고 치면 바로 바뀌어요. LDPlayer · MuMu 진짜 창 녹화에 휠도 들어가요.",
+      "version": "0.3.179",
+      "notes": "ImageAll 2 아이콘은 검정, 런처 아이콘은 빨강이 됐어요. 모양은 그대로예요.",
       "exe": "ImageAll2.exe",
       "default_dir": "C:\\ImageAll2",
       "package": {
-        "url": "https://github.com/cnswk/imageall-download/releases/download/imageall2-0.3.178/imageall2-0.3.178.zip",
+        "url": "https://github.com/cnswk/imageall-download/releases/download/imageall2-0.3.179/imageall2-0.3.179.zip",
         "roots": [
           "ImageAll2.exe",
           "maa",
           "MaaAgentBinary"
         ],
-        "size": 59020078,
-        "sig": "b26a551d3234b961d5262fa06ab6e8836c06ee73ea5434aeaca56a38167df262aa1c814a1369605b36eaee773ce7545700f639fcd59c0aa96ec0bf837a132805"
+        "size": 59015202,
+        "sig": "c866cbc1867a558efc51d780814718695dcf95ebdb3b85fbec949acbddf6fd6e8db17429b1180e07a6fa7334ec426e12e9d21b6a25e5eac337d9b833f08c1708"
       },
       "links": [
         {
@@ -31,14 +31,19 @@
         }
       ],
       "icon": {
-        "url": "https://raw.githubusercontent.com/cnswk/imageall-download/main/assets/imageall2_icon_v2.png",
-        "sig": "0763c1aba7c7eb3e881dbfbbe6013325bea5cbe7ef4919513f41aa7ffb4814579a0c57779f7fbfab3e5c7337985597ad7e8a4293585b1ecd1e5ddf5a201be70a"
+        "url": "https://raw.githubusercontent.com/cnswk/imageall-download/main/assets/imageall2_icon_v3.png",
+        "sig": "474924ea9280c71e9551d2d104307b733c167fa559225a97fdc722de712fd91e763ba8d3bb2d81ebd83aa0d5730ea3cfb618f6474329d9117befa4409f065d0c"
       },
       "banner": {
         "url": "https://raw.githubusercontent.com/cnswk/imageall-download/main/assets/imageall2_banner.png",
         "sig": "d98ca0c00d6b320600586642664281831f7aa77c23c72ad70c173ddb81d4fd1d0bc5ebc376221d736a8f77f36ad50b64a7d6e185abc954b03dbc8125e1c5a000"
       },
       "notices": [
+        {
+          "date": "2026-12-14",
+          "title": "ImageAll 2 0.3.179 아이콘 색이 바뀌었어요(런처 0.10.20도 같이)",
+          "body": "• ImageAll 2 아이콘이 검정 바탕이 됐어요. 파란 모서리와 흰 세모는 그대로예요. 바탕화면 · 작업 표시줄 · 창 제목 줄 · 트레이 아이콘이 모두 바뀌어요.\n• 런처 아이콘은 빨강 바탕이 됐어요(꽃잎은 분홍, 흰 세모는 그대로). 런처 목록의 ImageAll 2 그림도 검정으로 바뀌어요.\n• 바탕화면 아이콘은 윈도우가 기억해 둔 그림이라 조금 늦게 바뀔 수 있어요.\n• 기능 · 작업 파일은 그대로예요. 업데이트는 번호 창이 모두 꺼져 있을 때 돼요."
+        },
         {
           "date": "2026-12-14",
           "title": "ImageAll 2 0.3.178 [언제]에 남은 시간이 보여요",
@@ -1517,9 +1522,9 @@
     }
   ],
   "launcher": {
-    "version": "0.10.19",
-    "url": "https://github.com/cnswk/imageall-download/releases/download/launcher-0.10.19/MoaWingLauncher.exe",
-    "size": 9965568,
-    "sig": "cb85b276343145dc751b1f4fbdb96565cea205c5b99a40bd93bea783ae134414f833a7c0a2cdf7e6b941d9f5b8227f857c7ff689d71e724a6c6a51c8a3a23206"
+    "version": "0.10.20",
+    "url": "https://github.com/cnswk/imageall-download/releases/download/launcher-0.10.20/MoaWingLauncher.exe",
+    "size": 9964032,
+    "sig": "f5369148ebebd14aeaa1b3a579b1caf8fb348d7ddd4eb2f5bc5ac009d643219f402c04834d9a4f64e6886f8ea78989645e0e8ed7f9a37f24c5b28a647b0ecd05"
   }
 }
