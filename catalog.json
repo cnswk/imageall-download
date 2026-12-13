@@ -6,19 +6,19 @@
       "name": "ImageAll 2",
       "summary": "녹화 한 번이면 그림 매크로 완성",
       "description": "LDPlayer · MuMu · PC 게임 창을 이미지로 자동 클릭해요. 녹화하며 평소처럼 게임하면 누른 버튼이 이미지로 찍혀 매크로가 돼요.",
-      "version": "0.3.174",
-      "notes": "비활성 클릭 중에 윈도우가 마우스 훅을 떼면 바로 알아채고 다시 걸어요. 그 사이 직접 하신 클릭이 사라지는 일이 대개 한 번으로 줄어요. LDPlayer 화면에서 오른쪽 · 가운데 단추로 끄시는 중에도 기다려요.",
+      "version": "0.3.175",
+      "notes": "하는 일을 한 쪽에서 바로 골라요. 키 누르기 같은 일도 층층이 메뉴를 열지 않고 두 번 만에 골라요.",
       "exe": "ImageAll2.exe",
       "default_dir": "C:\\ImageAll2",
       "package": {
-        "url": "https://github.com/cnswk/imageall-download/releases/download/imageall2-0.3.174/imageall2-0.3.174.zip",
+        "url": "https://github.com/cnswk/imageall-download/releases/download/imageall2-0.3.175/imageall2-0.3.175.zip",
         "roots": [
           "ImageAll2.exe",
           "maa",
           "MaaAgentBinary"
         ],
-        "size": 58960456,
-        "sig": "5963fab978626b6ca747534d195f420ce312518184174a462ec913a16f34399873086bb3adedc22080b40b7be17fa747130e8a0aae86107210662d5199b47d09"
+        "size": 58954021,
+        "sig": "4baeb752df39a355f43c7491627c740a64ad93e7c5dfb47ad4e77a83d9674f9ea4084ea9dd0b1dec4dba5dd818d952e7bc5bfe02578f33395467d13007858103"
       },
       "links": [
         {
@@ -39,6 +39,11 @@
         "sig": "d98ca0c00d6b320600586642664281831f7aa77c23c72ad70c173ddb81d4fd1d0bc5ebc376221d736a8f77f36ad50b64a7d6e185abc954b03dbc8125e1c5a000"
       },
       "notices": [
+        {
+          "date": "2026-12-13",
+          "title": "ImageAll 2 0.3.175 하는 일 단추판",
+          "body": "• 인식 반응의 [하는 일 ▾], 이미지 줄의 '무엇을 · 어디를'(줄의 첫 줄 글을 클릭), 단계 오른쪽 클릭 메뉴의 '하는 일'이 같은 단추판이에요. '이 이미지를' [클릭 | 길게 | 드래그 | 휠 | 보기만] 줄과 '클릭 대신' [키 | 글자 | 뒤로 | 이동 | 쿠폰] 줄이 한 쪽에 다 보여요.\n• 키 누르기까지 이미지 줄에서는 네 번 누르던 것이 두 번, [하는 일 ▾]에서는 세 번이던 것이 두 번이에요.\n• 칸 이름은 짧게 썼어요. 마우스를 올리면 온 이름이 보여요. 못 고르는 칸은 흐리고, 마우스를 올리면 까닭이 보여요.\n• 지금 고른 칸을 한 번 더 누르면 메뉴만 닫혀요. 보기만 칸은 줄 앞 눈 단추와 같아서, 한 번 더 누르면 하던 일과 값이 돌아와요. 클릭 횟수 · 오른쪽 버튼으로 · 값 고치기는 단추판 아래에 예전처럼 있어요.\n• 작업 파일 형식은 그대로예요. 업데이트는 번호 창이 모두 꺼져 있을 때 돼요."
+        },
         {
           "date": "2026-12-13",
           "title": "ImageAll 2 0.3.174 비활성 클릭 다듬기",
