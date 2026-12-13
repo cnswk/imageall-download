@@ -6,19 +6,19 @@
       "name": "ImageAll 2",
       "summary": "녹화 한 번이면 그림 매크로 완성",
       "description": "LDPlayer · MuMu · PC 게임 창을 이미지로 자동 클릭해요. 녹화하며 평소처럼 게임하면 누른 버튼이 이미지로 찍혀 매크로가 돼요.",
-      "version": "0.3.179",
-      "notes": "ImageAll 2 아이콘은 검정, 런처 아이콘은 빨강이 됐어요. 모양은 그대로예요.",
+      "version": "0.3.180",
+      "notes": "업데이트한 뒤에도 바탕화면에 예전 색 아이콘이 남던 것을 고쳤어요. 켜면 저절로 바뀌어요.",
       "exe": "ImageAll2.exe",
       "default_dir": "C:\\ImageAll2",
       "package": {
-        "url": "https://github.com/cnswk/imageall-download/releases/download/imageall2-0.3.179/imageall2-0.3.179.zip",
+        "url": "https://github.com/cnswk/imageall-download/releases/download/imageall2-0.3.180/imageall2-0.3.180.zip",
         "roots": [
           "ImageAll2.exe",
           "maa",
           "MaaAgentBinary"
         ],
-        "size": 59015202,
-        "sig": "c866cbc1867a558efc51d780814718695dcf95ebdb3b85fbec949acbddf6fd6e8db17429b1180e07a6fa7334ec426e12e9d21b6a25e5eac337d9b833f08c1708"
+        "size": 59042995,
+        "sig": "d10e5f8bca653e63f01a0e52b634c852449311644ea69a2e034713f333a034c446b62580d15e77551ec9c4c474e4c082077de07d7464aa4c71c7fd5afa44bc0c"
       },
       "links": [
         {
@@ -39,6 +39,11 @@
         "sig": "d98ca0c00d6b320600586642664281831f7aa77c23c72ad70c173ddb81d4fd1d0bc5ebc376221d736a8f77f36ad50b64a7d6e185abc954b03dbc8125e1c5a000"
       },
       "notices": [
+        {
+          "date": "2026-12-14",
+          "title": "ImageAll 2 0.3.180 바탕화면 아이콘도 새 색으로 바뀌어요(런처 0.10.21도 같이)",
+          "body": "• 지난 판에서 아이콘 색을 바꿨는데, 바탕화면의 'MoaWing 런처' · 'ImageAll 2 1대1' 아이콘은 예전 남색으로 남아 있었어요. 윈도우가 예전 그림을 기억해 두고 다시 안 읽어서예요.\n• 이제 런처와 ImageAll 2가 켜질 때 한 번, 자기 바탕화면 바로 가기를 새 그림으로 고쳐 줘요. 켜고 몇 초 안에 바뀌고 따로 하실 일은 없어요.\n• 탐색기나 컴퓨터를 다시 켜지 않아요. 바로 가기 이름과 위치, 직접 바꿔 두신 아이콘은 그대로예요.\n• 기능 · 작업 파일은 그대로예요. 업데이트는 번호 창이 모두 꺼져 있을 때 돼요."
+        },
         {
           "date": "2026-12-14",
           "title": "ImageAll 2 0.3.179 아이콘 색이 바뀌었어요(런처 0.10.20도 같이)",
@@ -1522,9 +1527,9 @@
     }
   ],
   "launcher": {
-    "version": "0.10.20",
-    "url": "https://github.com/cnswk/imageall-download/releases/download/launcher-0.10.20/MoaWingLauncher.exe",
-    "size": 9964032,
-    "sig": "f5369148ebebd14aeaa1b3a579b1caf8fb348d7ddd4eb2f5bc5ac009d643219f402c04834d9a4f64e6886f8ea78989645e0e8ed7f9a37f24c5b28a647b0ecd05"
+    "version": "0.10.21",
+    "url": "https://github.com/cnswk/imageall-download/releases/download/launcher-0.10.21/MoaWingLauncher.exe",
+    "size": 10000384,
+    "sig": "9ae5d5d80d94bf64775b833acbd5bd3fb70dd0e9ba251df70f8136e8a37b4874a24c356c94c3f23a0a03b1f877bc75b0ce256d1fdd10591308118a6a8faaa90f"
   }
 }
