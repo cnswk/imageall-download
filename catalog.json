@@ -6,19 +6,19 @@
       "name": "ImageAll 2",
       "summary": "녹화 한 번이면 그림 매크로 완성",
       "description": "LDPlayer · MuMu · PC 게임 창을 이미지로 자동 클릭해요. 녹화하며 평소처럼 게임하면 누른 버튼이 이미지로 찍혀 매크로가 돼요.",
-      "version": "0.3.181",
-      "notes": "시간 칸과 숫자 칸을 다시 좌우로 끌어서 바꿀 수 있어요. 시간 칸은 앞 숫자를 잡으면 1시간씩, 뒤 숫자를 잡으면 1분씩 바뀌어요.",
+      "version": "0.3.182",
+      "notes": "PC 게임 창 배치 10개가 LDPlayer와 같은 크기(1920 화면이면 게임 화면 432×243)로, 화면 맨 위부터 4 · 4 · 2로 놓여요.",
       "exe": "ImageAll2.exe",
       "default_dir": "C:\\ImageAll2",
       "package": {
-        "url": "https://github.com/cnswk/imageall-download/releases/download/imageall2-0.3.181/imageall2-0.3.181.zip",
+        "url": "https://github.com/cnswk/imageall-download/releases/download/imageall2-0.3.182/imageall2-0.3.182.zip",
         "roots": [
           "ImageAll2.exe",
           "maa",
           "MaaAgentBinary"
         ],
-        "size": 59049380,
-        "sig": "e295fb91d046e15ebcd49cd1952760bf4b263416cd7d61ecf74a198f12a09992cc4985ce9cc95cecd2e27d95b42527b1637f00d4ecc5492333f07cf3c7adf101"
+        "size": 59039695,
+        "sig": "53a9af4375465c4b26f81fd322108ac4b687b2e6db68793ee33a2b2a369f5578db0d64171ddf12eeac31c34f7c52cb7cd7a82e15c6f57694e0ce0b9715c3110b"
       },
       "links": [
         {
@@ -39,6 +39,11 @@
         "sig": "d98ca0c00d6b320600586642664281831f7aa77c23c72ad70c173ddb81d4fd1d0bc5ebc376221d736a8f77f36ad50b64a7d6e185abc954b03dbc8125e1c5a000"
       },
       "notices": [
+        {
+          "date": "2026-12-14",
+          "title": "ImageAll 2 0.3.182 PC 게임 창 배치 10개가 LDPlayer와 같은 크기예요",
+          "body": "• PC 게임 창 배치 10개의 게임 화면이 LDPlayer 창 넷이 화면 가로에 꽉 차는 크기와 같아졌어요. 1920 화면이면 432×243이에요(예전 336×189).\n• 10개는 이제 오른쪽에 ImageAll 2 자리를 따로 비워 두지 않아요. 아래 줄이 둘이라 비는 오른쪽 아래 두 칸이 번호 창 자리예요.\n• 창 위 끝이 화면 맨 위라서, 화면 맨 위에 둔 LDPlayer 창과 위 끝이 같아요. LDPlayer 제목 줄이 조금 더 두꺼워서 게임 화면은 LDPlayer보다 조금 위에 있어요.\n• 배치 메뉴의 '오른쪽에 ImageAll 2 자리 남기기'를 끄면 10개가 들어가는 가장 큰 크기(1920 화면이면 464×261)가 돼요. 2개 · 4개 · 직접 크기는 그대로예요.\n• 이미 10개로 쓰시던 작업은 [창 정렬]을 누르면 새 크기 판으로 바뀌어요. 원본은 그대로 남아요. 업데이트는 번호 창이 모두 꺼져 있을 때 돼요."
+        },
         {
           "date": "2026-12-14",
           "title": "ImageAll 2 0.3.181 시간 칸을 다시 끌어서 바꿀 수 있어요",
