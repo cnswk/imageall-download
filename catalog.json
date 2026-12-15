@@ -6,19 +6,19 @@
       "name": "ImageAll 2",
       "summary": "녹화 한 번이면 그림 매크로 완성",
       "description": "LDPlayer · MuMu · PC 게임 창을 이미지로 자동 클릭해요. 녹화하며 평소처럼 게임하면 누른 버튼이 이미지로 찍혀 매크로가 돼요.",
-      "version": "0.3.183",
-      "notes": "새 기능 없이 기능 전체를 검수해서 잘못 돌던 곳 26가지를 고쳤어요. 쓰시던 작업은 그대로 열려요.",
+      "version": "0.3.184",
+      "notes": "기능을 한 번 더 깊이 검수해서 작은 문제를 예순 가지쯤 고쳤어요. 새 기능은 없고 쓰시던 작업은 그대로 열려요.",
       "exe": "ImageAll2.exe",
       "default_dir": "C:\\ImageAll2",
       "package": {
-        "url": "https://github.com/cnswk/imageall-download/releases/download/imageall2-0.3.183/imageall2-0.3.183.zip",
+        "url": "https://github.com/cnswk/imageall-download/releases/download/imageall2-0.3.184/imageall2-0.3.184.zip",
         "roots": [
           "ImageAll2.exe",
           "maa",
           "MaaAgentBinary"
         ],
-        "size": 59030892,
-        "sig": "bc632e198ae4fbb84a290495f3087961d700362643e72a922f76c3ef51f6596f0f60ef3f95d1208e6b5dc6cca99ea7ea7d8305d1c98ef6594c538b27fc797407"
+        "size": 59078210,
+        "sig": "bdc052ac7aea2b833c775f1edfebbe17378b7ae5dbbed307a95edc94ec509fc9e22e3d562c5658d216a8ac472058a033f306184da74f99bef0c1b440e07cb400"
       },
       "links": [
         {
@@ -39,6 +39,11 @@
         "sig": "d98ca0c00d6b320600586642664281831f7aa77c23c72ad70c173ddb81d4fd1d0bc5ebc376221d736a8f77f36ad50b64a7d6e185abc954b03dbc8125e1c5a000"
       },
       "notices": [
+        {
+          "date": "2026-12-16",
+          "title": "ImageAll 2 0.3.184 둘을 같이 쓸 때 안 되던 기능들을 고쳤어요",
+          "body": "• '하나씩' 폴더에서 간격을 기다리는 줄이 있으면 그 폴더의 다른 줄까지 멈추던 것을 고쳤어요.\n• ADB · 활성에서 길게 누르거나 길게 드래그하는 중에도 [정지]가 바로 먹어요.\n• 몇 번 내려서 찾은 뒤 '단계로 가기'로 돌아오면 목록을 덜 내리던 것을 고쳤어요.\n• 조건 줄에서 '멈춤'이나 '단계로 가기' 뒤에 둔 할 일이 안 되던 것을 고쳤어요. 이런 끝내는 할 일은 이제 늘 맨 끝에 놓여요.\n• 설정판에서 이미지를 다시 따도 이름 · 정확도 · 언제 · 붙여 둔 것이 그대로 남아요.\n• 설정판 칸에 숫자를 치다가 F7이나 다른 단추를 눌러도 친 값이 들어가요.\n• 쿠폰 넣기도 쿠폰 폴더에 정해 둔 요일 · 시간 · 쉬기를 지켜요.\n• 시간 던전 줄에 따로 정한 [언제]는 이제 안 써요. 시간 던전 설정판에서 정한 때만 따라요.\n• 게임 화면 크기가 작업과 다르면 있던 이미지 다시 따기도 막아요. 크기가 다른 이미지가 섞이지 않게요.\n• 꺼 둔 폴더를 지우면 안의 녹화도 꺼진 채 남아요. 실행 중인 PC 게임은 목록에서 못 빼요.\n• 업데이트는 번호 창이 모두 꺼져 있을 때 돼요."
+        },
         {
           "date": "2026-12-16",
           "title": "ImageAll 2 0.3.183 기능 전체를 검수해서 잘못 돌던 곳을 고쳤어요",
