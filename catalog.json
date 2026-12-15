@@ -6,19 +6,19 @@
       "name": "ImageAll 2",
       "summary": "녹화 한 번이면 그림 매크로 완성",
       "description": "LDPlayer · MuMu · PC 게임 창을 이미지로 자동 클릭해요. 녹화하며 평소처럼 게임하면 누른 버튼이 이미지로 찍혀 매크로가 돼요.",
-      "version": "0.3.182",
-      "notes": "PC 게임 창 배치 10개가 LDPlayer와 같은 크기(1920 화면이면 게임 화면 432×243)로, 화면 맨 위부터 4 · 4 · 2로 놓여요.",
+      "version": "0.3.183",
+      "notes": "새 기능 없이 기능 전체를 검수해서 잘못 돌던 곳 26가지를 고쳤어요. 쓰시던 작업은 그대로 열려요.",
       "exe": "ImageAll2.exe",
       "default_dir": "C:\\ImageAll2",
       "package": {
-        "url": "https://github.com/cnswk/imageall-download/releases/download/imageall2-0.3.182/imageall2-0.3.182.zip",
+        "url": "https://github.com/cnswk/imageall-download/releases/download/imageall2-0.3.183/imageall2-0.3.183.zip",
         "roots": [
           "ImageAll2.exe",
           "maa",
           "MaaAgentBinary"
         ],
-        "size": 59039695,
-        "sig": "53a9af4375465c4b26f81fd322108ac4b687b2e6db68793ee33a2b2a369f5578db0d64171ddf12eeac31c34f7c52cb7cd7a82e15c6f57694e0ce0b9715c3110b"
+        "size": 59030892,
+        "sig": "bc632e198ae4fbb84a290495f3087961d700362643e72a922f76c3ef51f6596f0f60ef3f95d1208e6b5dc6cca99ea7ea7d8305d1c98ef6594c538b27fc797407"
       },
       "links": [
         {
@@ -39,6 +39,11 @@
         "sig": "d98ca0c00d6b320600586642664281831f7aa77c23c72ad70c173ddb81d4fd1d0bc5ebc376221d736a8f77f36ad50b64a7d6e185abc954b03dbc8125e1c5a000"
       },
       "notices": [
+        {
+          "date": "2026-12-16",
+          "title": "ImageAll 2 0.3.183 기능 전체를 검수해서 잘못 돌던 곳을 고쳤어요",
+          "body": "• [정지]가 길게 누르기나 드래그를 하는 중에도 바로 먹어요. 예전에는 하던 누르기가 끝날 때까지 기다린 방식이 있었어요.\n• 하루 몇 번 · 쿠폰 기록 파일을 잠깐 못 읽을 때, 다른 번호 창이 적은 기록을 지울 수 있던 것을 막았어요.\n• 조건 이미지(안 보여야)와 긴 클릭 앞 딜레이를 같이 쓰면 조건이 맞아도 클릭하지 않고 넘어가던 것을 고쳤어요.\n• 이미지가 아주 많은 작업에서 '딜레이(계속 보여야)'를 길게 준 줄이 시작하지 못할 수 있던 것을 고쳤어요.\n• 같은 PC 게임을 둘 켜 두고 같이 껐다 켤 때 번호 창끼리 게임이 서로 바뀔 수 있던 것을 막았어요.\n• 시간 던전 · 수동 사냥 · 가방 줄에 [+ 추가]로 넣은 것이 이제 바로 위 단계와 같은 때에 돌아요. 예전에 넣어 둔 것은 저절로 안 바뀌니 빼고 다시 넣어 주세요.\n• 시간이나 숫자를 치고 바로 [닫기] · [완료]를 눌러도 친 값이 들어가요.\n• 이미지를 여럿 골라 [언제]에서 바꾸면 바꾼 줄만 모두에 들어가요. 예전에는 나머지 값까지 첫 이미지 것으로 바뀌었어요.\n• 디스크가 바쁠 때 화면이 잠깐 멈추던 것을 하나 고쳤어요. 업데이트는 번호 창이 모두 꺼져 있을 때 돼요."
+        },
         {
           "date": "2026-12-14",
           "title": "ImageAll 2 0.3.182 PC 게임 창 배치 10개가 LDPlayer와 같은 크기예요",
