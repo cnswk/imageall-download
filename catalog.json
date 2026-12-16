@@ -6,19 +6,19 @@
       "name": "ImageAll 2",
       "summary": "녹화 한 번이면 그림 매크로 완성",
       "description": "LDPlayer · MuMu · PC 게임 창을 이미지로 자동 클릭해요. 녹화하며 평소처럼 게임하면 누른 버튼이 이미지로 찍혀 매크로가 돼요.",
-      "version": "0.3.184",
-      "notes": "기능을 한 번 더 깊이 검수해서 작은 문제를 예순 가지쯤 고쳤어요. 새 기능은 없고 쓰시던 작업은 그대로 열려요.",
+      "version": "0.3.185",
+      "notes": "이미지 찾는 계산을 가볍게 해서 실행 중에 CPU를 덜 써요. 찾는 자리와 반응은 그대로예요.",
       "exe": "ImageAll2.exe",
       "default_dir": "C:\\ImageAll2",
       "package": {
-        "url": "https://github.com/cnswk/imageall-download/releases/download/imageall2-0.3.184/imageall2-0.3.184.zip",
+        "url": "https://github.com/cnswk/imageall-download/releases/download/imageall2-0.3.185/imageall2-0.3.185.zip",
         "roots": [
           "ImageAll2.exe",
           "maa",
           "MaaAgentBinary"
         ],
-        "size": 59078210,
-        "sig": "bdc052ac7aea2b833c775f1edfebbe17378b7ae5dbbed307a95edc94ec509fc9e22e3d562c5658d216a8ac472058a033f306184da74f99bef0c1b440e07cb400"
+        "size": 59064764,
+        "sig": "78317e94bf143e97167cc1d78d26df0716191bc740205382c9b070a42f2ca1ee3603a6afd30b075c0060338f77567cc137ba65d3ca079f12556403636d21b505"
       },
       "links": [
         {
@@ -39,6 +39,11 @@
         "sig": "d98ca0c00d6b320600586642664281831f7aa77c23c72ad70c173ddb81d4fd1d0bc5ebc376221d736a8f77f36ad50b64a7d6e185abc954b03dbc8125e1c5a000"
       },
       "notices": [
+        {
+          "date": "2026-12-16",
+          "title": "ImageAll 2 0.3.185 실행 중에 컴퓨터를 덜 써요",
+          "body": "• 화면에서 이미지를 찾는 계산을 절반 아래로 줄였어요. 실행 중에 CPU를 덜 써서 창을 여러 개 켜도 덜 버거워요.\n• 0.3.183부터 '느리게 · 아주 느리게' 작업이 실행 중에 CPU를 예전보다 더 쓰던 것을 고쳤어요. 이제 그 전보다도 덜 써요.\n• 찾는 자리 · 정확도 · 반응하는 빠르기는 그대로예요. 쓰시던 작업도 그대로 열려요.\n• 업데이트는 번호 창이 모두 꺼져 있을 때 돼요."
+        },
         {
           "date": "2026-12-16",
           "title": "ImageAll 2 0.3.184 둘을 같이 쓸 때 안 되던 기능들을 고쳤어요",
